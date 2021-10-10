@@ -1,4 +1,4 @@
-# Competition result
+# Competition rank board
 
 | Ranking | Elapsed Time(s) | Name | Submission Date  |
 | ---     |     ---      | ---  |  ---             |
